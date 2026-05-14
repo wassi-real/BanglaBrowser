@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BanglaBrowser — Bangladesh's first web browser. Minimal, fast, Firefox-based, privacy-minded." />
+  <meta name="theme-color" content="#03170d" />
+  <title>BanglaBrowser — Bangladesh's First Web Browser</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="assets/default256.png" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="BanglaBrowser home">
+        <img class="logo-mark" src="assets/default256.png" alt="" aria-hidden="true" />
+        <span class="logo-text">BanglaBrowser</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#download">Download</a>
+        <a href="https://github.com/wassi-real/BanglaBrowser/raw/main/banglabrowser-142.0a1.en-US.win64.installer.exe" class="btn btn-primary btn-sm nav-cta">Get the Browser</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="badge">
+          <span class="dot"></span>
+          Bangladesh's first web browser
+        </div>
+
+        <div class="brand-block">
+          <img class="brand-mark" src="assets/default256.png" alt="" aria-hidden="true" />
+          <span class="brand-name">BanglaBrowser</span>
+        </div>
+
+        <h1 class="hero-title">
+          Bangladesh's First Web Browser <br/>
+          <span class="accent-text">Built for Speed</span>
+        </h1>
+
+        <p class="hero-sub">
+          BanglaBrowser is an independent browser made in Bangladesh — lightweight,
+          Firefox-based, with a clean dark UI. Fast, private, and beautifully simple.
+        </p>
+
+        <div class="hero-actions">
+          <a href="https://github.com/wassi-real/BanglaBrowser/raw/main/banglabrowser-142.0a1.en-US.win64.installer.exe" class="btn btn-primary btn-lg">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>
+            </svg>
+            Download for Windows
+          </a>
+          <a href="#features" class="btn btn-secondary btn-lg">
+            Explore features
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"/><path d="m13 5 7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <div class="meta-item">
+            <strong>~78 MB</strong>
+            <span>Installer Size</span>
+          </div>
+          <div class="meta-divider"></div>
+          <div class="meta-item">
+            <strong>Firefox</strong>
+            <span>Based Engine</span>
+          </div>
+          <div class="meta-divider"></div>
+          <div class="meta-item">
+            <strong>100%</strong>
+            <span>Free to use</span>
+          </div>
+        </div>
+
+        <figure class="hero-preview" data-reveal>
+          <img src="assets/main.png" alt="BanglaBrowser dark green new tab screen" />
+          <figcaption>
+            <span>Live preview</span>
+            Dark green new tab experience
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="hero-bg" aria-hidden="true"></div>
+    </section>
+
+
+    <!-- ============ BROWSER MOCKUP ============ -->
+    <!-- <section class="mockup-section">
+      <div class="container">
+        <div class="browser-mockup" data-reveal>
+          <div class="browser-chrome">
+            <div class="window-controls">
+              <span class="control control-red"></span>
+              <span class="control control-yellow"></span>
+              <span class="control control-green"></span>
+            </div>
+            <div class="browser-tabs">
+              <div class="tab tab-active">
+                <img class="tab-favicon" src="assets/default256.png" alt="" aria-hidden="true" />
+                <span class="tab-title">BanglaBrowser — Home</span>
+                <span class="tab-close">×</span>
+              </div>
+              <div class="tab">
+                <img class="tab-favicon" src="assets/default256.png" alt="" aria-hidden="true" />
+                <span class="tab-title">Documentation</span>
+              </div>
+              <div class="tab">
+                <img class="tab-favicon" src="assets/default256.png" alt="" aria-hidden="true" />
+                <span class="tab-title">Community</span>
+              </div>
+              <button class="tab-new" aria-label="New tab">+</button>
+            </div>
+          </div>
+
+          <div class="browser-toolbar">
+            <button class="nav-btn" aria-label="Back">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button class="nav-btn" aria-label="Forward">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <button class="nav-btn" aria-label="Refresh">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>
+            </button>
+            <div class="address-bar">
+              <svg class="lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              <span class="url"><span class="url-secure">https://</span>banglabrowser.app</span>
+              <span class="url-action">★</span>
+            </div>
+            <button class="nav-btn" aria-label="Menu">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+            </button>
+          </div>
+
+          <div class="browser-viewport image-viewport">
+            <img src="assets/main.png" alt="BanglaBrowser dark green browser interface" />
+          </div>
+        </div>
+
+        <div class="mockup-glow" aria-hidden="true"></div>
+      </div>
+    </section> -->
+
+
+    <!-- ============ FEATURES ============ -->
+    <section class="features" id="features">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">Features</span>
+          <h2>Everything you need. Nothing you don't.</h2>
+          <p>The browser Bangladesh deserved — fast, focused, and minimal, without compromising what matters.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>Lightweight Performance</h3>
+            <p>Optimized for low memory usage and lightning-fast page loads on any machine.</p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+            </div>
+            <h3>Minimal Modern UI</h3>
+            <p>A clean, distraction-free interface that puts the web — not the browser — first.</p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/></svg>
+            </div>
+            <h3>Firefox-Based Stability</h3>
+            <p>Built on the proven Gecko engine for a reliable, secure, and standards-compliant experience.</p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+            </div>
+            <h3>Rounded Blocky Design</h3>
+            <p>Soft corners, generous spacing, and tactile shadows that feel right at home in 2026.</p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="3"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>Privacy Friendly</h3>
+            <p>Built-in tracker blocking and no telemetry by default. Your data stays with you.</p>
+          </article>
+
+          <article class="feature-card" data-reveal>
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+            </div>
+            <h3>Clean Browsing Experience</h3>
+            <p>No clutter. No bloat. Just a quiet, calm space to think, read, and explore the web.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ SCREENSHOTS ============ -->
+    <!-- <section class="screenshots" id="screenshots">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow">Screenshots</span>
+          <h2>A closer look at BanglaBrowser</h2>
+          <p>See how every detail — from the tabs to the spaces — was designed for clarity.</p>
+        </div>
+
+        <div class="screenshot-grid">
+          <figure class="shot shot-lg" data-reveal>
+            <div class="shot-image shot-1">
+              <img src="assets/main.png" alt="BanglaBrowser home view screenshot" />
+            </div>
+            <figcaption>Home View</figcaption>
+          </figure>
+          <figure class="shot" data-reveal>
+            <div class="shot-image shot-2">
+              <img src="assets/default256.png" alt="BanglaBrowser app icon" />
+            </div>
+            <figcaption>App Icon</figcaption>
+          </figure>
+          <figure class="shot" data-reveal>
+            <div class="shot-image shot-3">
+              <img src="assets/main.png" alt="BanglaBrowser focused start screen" />
+            </div>
+            <figcaption>Focused Start Screen</figcaption>
+          </figure>
+          <figure class="shot" data-reveal>
+            <div class="shot-image shot-4">
+              <img src="assets/default256.png" alt="BanglaBrowser logo close up" />
+            </div>
+            <figcaption>Browser Identity</figcaption>
+          </figure>
+          <figure class="shot shot-lg" data-reveal>
+            <div class="shot-image shot-5">
+              <img src="assets/main.png" alt="BanglaBrowser dark theme interface screenshot" />
+            </div>
+            <figcaption>Dark Theme Interface</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section> -->
+
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <div class="container about-inner" data-reveal>
+        <span class="eyebrow">About</span>
+        <h2>Bangladesh's first web browser.</h2>
+        <p>
+          BanglaBrowser is built in Bangladesh as an independent project — the country's
+          first-ever dedicated web browser focused on simplicity, clean design, and a fast
+          browsing experience. Calm, fast, and out of your way so the web stays center stage.
+        </p>
+      </div>
+    </section>
+
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="container contact-inner" data-reveal>
+        <span class="eyebrow">Contact</span>
+        <h2>We're here to help</h2>
+        <p class="contact-lead">
+          Questions, feedback, or support — reach out anytime.
+        </p>
+        <div class="contact-cards">
+          <a href="mailto:wassi.real@gmail.com" class="contact-card">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">wassi.real@gmail.com</span>
+          </a>
+          <a href="https://wa.me/8801942095596" class="contact-card" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">WhatsApp</span>
+            <span class="contact-value">+880 1942 095596</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ DOWNLOAD ============ -->
+    <section class="download" id="download">
+      <div class="container">
+        <div class="download-card" data-reveal>
+          <img class="download-icon" src="assets/default256.png" alt="" aria-hidden="true" />
+          <h2>Download BanglaBrowser</h2>
+          <p>Available for Windows 10 and 11 · 64-bit</p>
+          <span class="version-tag">142.0a1 · Windows 64-bit · May 2026</span>
+
+          <a href="https://github.com/wassi-real/BanglaBrowser/raw/main/banglabrowser-142.0a1.en-US.win64.installer.exe" class="btn btn-primary btn-xl">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>
+            </svg>
+            Download for Windows
+          </a>
+
+          <span class="download-note">Free · Privacy-minded · No tracking</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="logo-mark" src="assets/default256.png" alt="" aria-hidden="true" />
+        <span>BanglaBrowser</span>
+      </div>
+
+      <nav class="footer-links">
+        <a href="https://github.com/wassi-real/BanglaBrowser" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#contact">Contact</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+      </nav>
+
+      <div class="footer-contact">
+        <a href="mailto:wassi.real@gmail.com">wassi.real@gmail.com</a>
+        <span class="footer-contact-sep" aria-hidden="true">·</span>
+        <a href="https://wa.me/8801942095596" target="_blank" rel="noopener noreferrer">WhatsApp +880 1942 095596</a>
+      </div>
+
+      <p class="footer-copy">© <span id="year">2026</span> BanglaBrowser. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
